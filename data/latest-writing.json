@@ -1,10 +1,16 @@
 {
-  "updated_at": "2026-11-20T19:05:24.062369Z",
+  "updated_at": "2026-12-03T13:24:38.593582Z",
   "sources": {
     "substack": {
       "title": "The Urban Stack",
       "url": "https://abhaskjha.substack.com/",
       "items": [
+        {
+          "title": "Who Was Accrual Accounting For?",
+          "url": "https://abhaskjha.substack.com/p/who-was-accrual-accounting-for",
+          "date": "2026-11-18T04:00:53Z",
+          "summary": "A Ministry of Finance memory, a Florentine ledger, and why accrual accounting never took root in Indian cities."
+        },
         {
           "title": "Who Pays for Africa\u2019s Urban Future?",
           "url": "https://abhaskjha.substack.com/p/fast-late-and-poor",
@@ -34,12 +40,6 @@
           "url": "https://abhaskjha.substack.com/p/making-a-career-in-development-finance",
           "date": "2026-10-02T10:09:04Z",
           "summary": "Some advice to young professionals"
-        },
-        {
-          "title": "When the Map Changes Hands",
-          "url": "https://abhaskjha.substack.com/p/when-the-map-changes-hands",
-          "date": "2026-09-25T10:30:01Z",
-          "summary": "Data, legibility and the new safeguards problem in fragile states"
         }
       ]
     },
