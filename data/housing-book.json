@@ -19,10 +19,15 @@
       "bytes": 2914103,
       "sha256": "2e6828d145ba53f54dda8ddf44ede827a3d85724ce38051706e94dbee60948ea"
     },
+    "front_matter": {
+      "filename": "housing-chapters/front-matter-and-introduction.pdf",
+      "bytes": 1504201,
+      "sha256": "11b0b39968279dc8b024f6875f2d5595b6ea16bd201d300f18ab12d05fecefb0"
+    },
     "chapter_zip": {
       "filename": "housing-the-next-billion-chapters.zip",
-      "bytes": 23319904,
-      "sha256": "9613c9ddfca5412e9397f95e0c87163522fcc14829ca25e660ee9d1521deb4da"
+      "bytes": 24510372,
+      "sha256": "5e4d4a3ae420f2a1e71983de01c321963df9130acf0f5590cf9245f3a6e4f58f"
     }
   },
   "chapter_downloads": [
