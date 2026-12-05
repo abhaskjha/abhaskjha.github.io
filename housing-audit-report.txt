@@ -21,6 +21,6 @@ The 16 chapters, 49 substantive tables, 16 chapter summary tables and 14 interio
 
 The complete PDF and paperback interior remain 334 pages. Chapter start pages and contents pagination are unchanged. Chapter PDFs match the full book and contain the complete bibliography. Internal PDF destinations and EPUB content parity pass. EPUBCheck reports no errors or warnings; all 70 arithmetic checks pass. Paperback fonts are embedded and no interior image is below 299 ppi.
 
-Visual review for this update covered all 37 pages whose extracted text changed, including bibliography reflow, followed by inspection of the final formatting corrections. The rest retains the previously inspected layout. The November 16 baseline is unchanged.
+Visual review for this update covered all 37 pages whose extracted text changed, including bibliography reflow, followed by inspection of the final formatting corrections. The rest retains the previously inspected layout. For the subsequent final-label update, the changed publication-notes page was inspected and chapter pagination rechecked. The November 16 baseline is unchanged.
 
-The discussion-edition and expert-review labels remain. Kindle device review, printer-platform preview and a physical proof remain outstanding. ISBN arrangements remain separate. No KDP Select enrollment has been made.
+The author approved removal of the draft label and publication as the final edition on 5 December 2026. Kindle device review, printer-platform preview and a physical proof remain outstanding. ISBN arrangements remain separate. No KDP Select enrollment has been made.

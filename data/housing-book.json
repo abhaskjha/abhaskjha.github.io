@@ -6,35 +6,35 @@
   "pdf_pages": 334,
   "chapters": 16,
   "tables": 49,
-  "status": "Discussion edition — expert-review draft",
-  "audit_scope": "All 423 current references reviewed. Four previously flagged source checks resolved by verified replacements, narrower attribution or deletion; expert-review status retained.",
+  "status": "Final edition",
+  "audit_scope": "All 423 current references reviewed. Four previously flagged source checks resolved by verified replacements, narrower attribution or deletion.",
   "files": {
     "pdf": {
       "filename": "housing-the-next-billion-discussion-edition.pdf",
-      "bytes": 4928087,
-      "sha256": "b329724ceb4864242712f7dcae6be50d78615c72dafc8d3ee1915f0646d607ee"
+      "bytes": 4927960,
+      "sha256": "12a980dd96fa83c51ee620775dc76f573b35eb48f63d13264ef1be615d5dc6ab"
     },
     "epub": {
       "filename": "housing-the-next-billion.epub",
-      "bytes": 2914039,
-      "sha256": "3c332581963cb3bec9eba032e77bdf333d48a4d6ba1049e285219eefe13634f6"
+      "bytes": 2914002,
+      "sha256": "def364f324ffcf7be811c18591bc0334bd3b22e3ccb93aeafa50a3a9ee5c6a31"
     },
     "chapter_zip": {
       "filename": "housing-the-next-billion-chapters.zip",
-      "bytes": 23322993,
-      "sha256": "3c59379aca07056d4954f0f529da1c9bfefe53d467068a076184e43f254b2e4f"
+      "bytes": 23323006,
+      "sha256": "c9a01b651052fd96567cf56bbb37fe5a27be6eefdb3549391eed09a73aa52a4a"
     },
     "audit_report": {
       "filename": "housing-audit-report.txt",
-      "bytes": 3855,
-      "sha256": "a8a9a6a489af7a98436ad0cfbf982f2e1540a56a260a56b24c05348af7483c5b"
+      "bytes": 4025,
+      "sha256": "0bb5b802ea0fa577cc81a873da25485eb5cc86daf7cd9c605edc3df01d672c61"
     }
   },
   "chapter_downloads": [
     {
       "filename": "housing-chapters/chapter-01.pdf",
       "bytes": 2016247,
-      "sha256": "3aef0e56ffee5784d28ce2f193244201e72692b8e3fee60377c00486547f4829",
+      "sha256": "ed2a4973ff907175791390b0f62e330e6c0f38ec81df20b63980b6a04c39bd0b",
       "number": 1,
       "title": "1. Land Rights and the Path to Serviced Housing",
       "source_pages": [
@@ -49,7 +49,7 @@
     {
       "filename": "housing-chapters/chapter-02.pdf",
       "bytes": 1973025,
-      "sha256": "7935cf05cd4b8cc3193e93b22284fdbfdff5b6c7589f8017c22c117c906c6c73",
+      "sha256": "5333ef0b7b8d815c3134db8bdcadd83977dd93d2dc333b628fef971ac61a2bab",
       "number": 2,
       "title": "2. Planning Rules and the Cost of Safe Housing",
       "source_pages": [
@@ -64,7 +64,7 @@
     {
       "filename": "housing-chapters/chapter-03.pdf",
       "bytes": 1978951,
-      "sha256": "9d8f937d47527e494b76fffbb8bdf0dac0502fe7f5876110f7b0aef2127c3e84",
+      "sha256": "b1cc52e6553d66b0093d62133a0db15d466220db8410efe7a34da80a2943e52c",
       "number": 3,
       "title": "3. Infrastructure and the Delivery of Serviced Land",
       "source_pages": [
@@ -79,7 +79,7 @@
     {
       "filename": "housing-chapters/chapter-04.pdf",
       "bytes": 1943296,
-      "sha256": "7acb5e74fed81649a2dce5368a00d49ec2de0d4498c6fae3e9b826a3239a6555",
+      "sha256": "47cf867a74bdacae482e26e809c4bc778e194cae414cf2077352c6e7e0dca493",
       "number": 4,
       "title": "4. Metropolitan Growth and Access to Opportunity",
       "source_pages": [
@@ -94,7 +94,7 @@
     {
       "filename": "housing-chapters/chapter-05.pdf",
       "bytes": 1940279,
-      "sha256": "433e50fd442ced0e22e6ceb1a00230f425a988cccf216918806ccdcea5c8106d",
+      "sha256": "d6775286dfd41847295926e62550efd9d7b314b6c7d9ea3b5951b4a7b9d7e71f",
       "number": 5,
       "title": "5. Construction Costs and Housing Production",
       "source_pages": [
@@ -109,7 +109,7 @@
     {
       "filename": "housing-chapters/chapter-06.pdf",
       "bytes": 2052722,
-      "sha256": "82331311623ea20a23d359bc595de325255a1d883ac0b65d6b913f8398948720",
+      "sha256": "981ea07086540168f6d1af257e7597e86e426d16ae01e15cc13451d672713ca4",
       "number": 6,
       "title": "6. Rental Housing and Secure Tenure",
       "source_pages": [
@@ -124,7 +124,7 @@
     {
       "filename": "housing-chapters/chapter-07.pdf",
       "bytes": 1981137,
-      "sha256": "7f0b0104e258fb993d241e8acd6d613c496e52f54ba76417f0ad7e220d74d231",
+      "sha256": "14213a5ab6eec73f479a723803fb0904e0c8a8c761298af0e02679cbff39b79e",
       "number": 7,
       "title": "7. Housing Finance for Households and Small Builders",
       "source_pages": [
@@ -139,7 +139,7 @@
     {
       "filename": "housing-chapters/chapter-08.pdf",
       "bytes": 1990578,
-      "sha256": "4c114603374596683bbc71679d3d8628f04599d6b507633a0ddd859b8c24ddd8",
+      "sha256": "b5d8771611bfad2c19ea9875e814abbf9b38a63e149d510b0ece79e6a1c33954",
       "number": 8,
       "title": "8. Housing Subsidies and Who Benefits",
       "source_pages": [
@@ -154,7 +154,7 @@
     {
       "filename": "housing-chapters/chapter-09.pdf",
       "bytes": 1965484,
-      "sha256": "0649031fdad6a6d133cad4700436f8e4ffad912d145a74ea41398fe86776edc7",
+      "sha256": "3f0bad272fb734f848dd71ba182bdfb50be99ee92fbb116cdf250c2461d1b86b",
       "number": 9,
       "title": "9. Public Finance and the Full Cost of Housing",
       "source_pages": [
@@ -169,7 +169,7 @@
     {
       "filename": "housing-chapters/chapter-10.pdf",
       "bytes": 2004018,
-      "sha256": "3c7dbb70ba347ebd217f86a4dcb362734ef21c4bf266589493b9fa8383e6387b",
+      "sha256": "09c2ab5d4dd097c0e32e121727e00aa9cd480c739d67c3c5e78583497ab30665",
       "number": 10,
       "title": "10. Maintenance and Long-Term Housing Affordability",
       "source_pages": [
@@ -184,7 +184,7 @@
     {
       "filename": "housing-chapters/chapter-11.pdf",
       "bytes": 1988127,
-      "sha256": "690af848ba395e510c3c7111ebbad43d5d1a9dc2c3ba5b44d2f2fb3dde666a1c",
+      "sha256": "5a2f60c5edf4194baff11b541e70243bdfce34d64ee2a452e54e11b12634f8f2",
       "number": 11,
       "title": "11. Safer Housing and Recovery from Disaster",
       "source_pages": [
@@ -199,7 +199,7 @@
     {
       "filename": "housing-chapters/chapter-12.pdf",
       "bytes": 2003655,
-      "sha256": "6da2798099456153c9d408ad19f50360e17302d2cd77b76405f9059e2312f281",
+      "sha256": "adfa7060b1e97bdbc94faa776e4ad9380aaef4975e49ed3133e344f249c564e3",
       "number": 12,
       "title": "12. Institutions and Procurement for Housing Delivery",
       "source_pages": [
@@ -214,7 +214,7 @@
     {
       "filename": "housing-chapters/chapter-13.pdf",
       "bytes": 1963509,
-      "sha256": "9b85d7c988964247a0c756224ce97ae181c9e98d644f173a89aeb0fb68776074",
+      "sha256": "a1db0646c4f20f3bf87aed939df9f989a1bc565048e0a6cf18910ae61e62dce5",
       "number": 13,
       "title": "13. Redevelopment and the Rights of Existing Residents",
       "source_pages": [
@@ -229,7 +229,7 @@
     {
       "filename": "housing-chapters/chapter-14.pdf",
       "bytes": 1968733,
-      "sha256": "154219e52495d718d2cf5aac7e4653717be38297307867697176948d03fb2f03",
+      "sha256": "538fcc23ac42eae09cfb118c1957f4e55311429942bc12435d60b227be502a72",
       "number": 14,
       "title": "14. Inclusive Neighbourhoods and Access to Services",
       "source_pages": [
@@ -244,7 +244,7 @@
     {
       "filename": "housing-chapters/chapter-15.pdf",
       "bytes": 1982494,
-      "sha256": "cb4e962a7f0747111a0de5db30a464675a3c2e800f0a123dcb004e9c5dc6fab9",
+      "sha256": "f3025eee36334c78439412ca7dae7bd28f5dd8f11094070cc4a3469dce4e6bdd",
       "number": 15,
       "title": "15. Measuring Housing Outcomes and Household Welfare",
       "source_pages": [
@@ -259,7 +259,7 @@
     {
       "filename": "housing-chapters/chapter-16.pdf",
       "bytes": 1907618,
-      "sha256": "c83b90aee66dc13767f4b436d5d09f8a0d03841a38fb0898389467e671598035",
+      "sha256": "8249a49a3831ed730fdcc980d83d1bf3a4e08511c63332c93cdfdbdf77c1bad8",
       "number": 16,
       "title": "16. A Practical Agenda for Affordable Housing",
       "source_pages": [
