@@ -1,0 +1,27 @@
+# Factual and bibliography audit — 5 December 2026
+
+The audit pass covers all 424 current references and their cited passages. It resulted in 102 marginal corrections to claims, attribution, bibliographic details and source links. It does not certify that every original source has been inspected. The book remains an expert-review draft.
+
+## Corrections
+
+The exact before/after record is in Applied_audit_corrections.md. Changes include removing a conflicting UN-Habitat deficit estimate; correcting source titles, years and attribution; distinguishing NMRC refinancing outstanding from cumulative lending; narrowing unsafe-building counts to the reported sample; correcting Katerra's bankruptcy chapter; replacing misplaced citations and adding direct sources for Houston, Indian construction projects and DDA maintenance arrangements. Unsupported wording about Mukuru eviction negotiations and an unverified pilot sample count were removed. The argument, chapter structure, personal accounts and author recommendations were preserved.
+
+## Verification boundary
+
+396 references have claim-support verification; 21 have applied, verified corrections. Three claims are corroborated by co-cited sources (R283, R373, R385) where access to an individual cited source was limited. Four source checks remain partial:
+
+- R090 and R465: NHB 2025 figures and table arithmetic were checked against publicly accessible report text. The original table images could not be inspected.
+- R462: the CODI canal account supports collective and on-site/nearby upgrading. Thirty-year leases are corroborated by UN-Habitat's case account; the exact passage in the original 2019 CODI PDF remains inaccessible.
+- R516: Burgess's article identity and the interpretation were checked against bibliographic records and scholarly discussion. The original full article was unavailable.
+
+Verification may use an original publication, official abstract or indexed original passage, rather than full-text inspection of every source. The reference ledger records the evidence boundary individually. Author recollections are treated as recollections, and policy recommendations and illustrative calculations are distinguished from empirical findings. No known fabricated reference is retained; this is not an unconditional guarantee that every source is error-free.
+
+## Editorial and file checks
+
+No unresolved citation keys, uncited bibliography entries, exact duplicate references, repeated long paragraphs or placeholders were found. Shared sources used for distinct claims remain documented. All 16 chapters, 49 substantive tables, 16 chapter summary tables and 14 interior illustrations are retained. The Hazaribagh vignette remains on page 13.
+
+The complete PDF has 334 pages. Each chapter PDF matches its source pages and appends the complete bibliography. Contents pagination matches the rendered headings. Internal PDF destinations pass validation. All 3,553 checked manuscript paragraphs appear in the EPUB; EPUBCheck 5.3.0 reports zero errors and warnings. All 70 numerical checks pass. The paperback body matches the PDF; fonts are embedded and no interior image is below 299 ppi.
+
+All 28 page-overview sheets were inspected, with focused full-size inspection of revised material and bibliography pages. This is not a claim of word-by-word proofreading from every rendered page. The November 16 baseline is unchanged.
+
+Kindle Previewer/device review, printer-platform preview and a physical proof remain outstanding. ISBN arrangements remain separate. No KDP Select enrollment has been made.

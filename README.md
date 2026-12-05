@@ -28,7 +28,7 @@ Static GitHub Pages site for Abhas Jha.
 
 ## Canonical housing book
 
-**Housing the Next Billion: A Practitioner’s Handbook** — revised discussion edition dated **5 December 2026**, with 333 pages and 16 chapters.
+**Housing the Next Billion: A Practitioner’s Handbook** — revised discussion edition dated **5 December 2026**, with 334 pages and 16 chapters.
 
 - Download page: `housing-the-next-billion.html`
 - Individual chapters: `housing-chapters/` (original numbering; full bibliography in each)
