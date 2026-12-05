@@ -23,11 +23,6 @@
       "filename": "housing-the-next-billion-chapters.zip",
       "bytes": 23319904,
       "sha256": "9613c9ddfca5412e9397f95e0c87163522fcc14829ca25e660ee9d1521deb4da"
-    },
-    "audit_report": {
-      "filename": "housing-audit-report.txt",
-      "bytes": 4025,
-      "sha256": "0bb5b802ea0fa577cc81a873da25485eb5cc86daf7cd9c605edc3df01d672c61"
     }
   },
   "chapter_downloads": [
